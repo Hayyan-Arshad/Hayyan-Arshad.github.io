@@ -159,11 +159,11 @@
   <div class="wrap">
     <a class="brand" href="#">hayyan<b>.arshad</b><span class="cursor" aria-hidden="true"></span></a>
     <div class="links">
-      <a href="#research">research</a>
-      <a href="#work">work</a>
-      <a class="opt" href="#publications">publications</a>
-      <a class="opt" href="#journey">journey</a>
-      <a class="cv" href="cv.pdf" target="_blank" rel="noopener">cv.pdf</a>
+      <a href="#research">Research</a>
+      <a href="#work">Work</a>
+      <a class="opt" href="#publications">Publications</a>
+      <a class="opt" href="#journey">Journey</a>
+      <a class="cv" href="cv.pdf" target="_blank" rel="noopener">CV</a>
     </div>
   </div>
 </nav>
@@ -188,35 +188,35 @@
     </div>
 
     <div class="now">
-      <div class="now-head"><span>// now</span><span class="live">labels: 4% · training</span></div>
+      <div class="now-head"><span>// Now</span><span class="live">Labels: 4% · Training</span></div>
       <canvas id="field" aria-hidden="true"></canvas>
-      <div class="legend"><span class="k-lab">■</span> labeled &nbsp; <span class="k-pseudo">□</span> pseudo-labeled &nbsp; <span class="k-un">·</span> unlabeled</div>
+      <div class="legend"><span class="k-lab">■</span> Labeled &nbsp; <span class="k-pseudo">□</span> Pseudo-Labeled &nbsp; <span class="k-un">·</span> Unlabeled</div>
       <p>Working at Oracle and applying to master's programs for Fall 2027. Currently reading about knowledge distillation and learning with noisy labels.</p>
     </div>
   </div>
 
   <section id="research">
-    <h2 class="sec-title"><span>~/</span>research</h2>
+    <h2 class="sec-title"><span>~/</span>Research</h2>
     <p class="sec-sub">What I keep coming back to.</p>
     <div class="interests">
-      <div class="interest"><h3>semi-supervised learning</h3><p>Making use of large unlabeled datasets when only a few expert labels exist.</p></div>
-      <div class="interest"><h3>knowledge distillation</h3><p>Moving what a large foundation model knows into a small model that is cheap to run.</p></div>
-      <div class="interest"><h3>imperfect labels</h3><p>Training on noisy or automatically generated labels, such as the output of a classical algorithm.</p></div>
+      <div class="interest"><h3>Semi-Supervised Learning</h3><p>Making use of large unlabeled datasets when only a few expert labels exist.</p></div>
+      <div class="interest"><h3>Knowledge Distillation</h3><p>Moving what a large foundation model knows into a small model that is cheap to run.</p></div>
+      <div class="interest"><h3>Imperfect Labels</h3><p>Training on noisy or automatically generated labels, such as the output of a classical algorithm.</p></div>
     </div>
   </section>
 
   <section id="work">
-    <h2 class="sec-title"><span>~/</span>work</h2>
+    <h2 class="sec-title"><span>~/</span>Work</h2>
     <p class="sec-sub">Research projects, most recent first.</p>
     <div class="grid">
 
       <article class="card wide">
         <div class="art"><img src="assets/thesis-framework.png" alt="Mutual learning framework: the U-Net's predicted mask becomes box and point prompts for SAM, and both models are trained with supervised and mutual losses."></div>
         <div class="body">
-          <div class="meta">bachelor's thesis · 2024–25</div>
+          <div class="meta">Bachelor's Thesis · 2024–25</div>
           <h3>Semi-supervised cyst segmentation via SAM and U-Net mutual learning</h3>
           <p>A small EfficientNetB2-UNet and MedSAM learn from each other on unlabeled OCT scans. The U-Net's predicted masks become box and point prompts for MedSAM, and a Dice-based consistency loss ties the two together. <b>The U-Net improved from 0.720 to 0.785 Dice</b> under patient-wise five-fold cross-validation, and only the U-Net is needed at inference.</p>
-          <div class="tags"><span class="tag">PyTorch</span><span class="tag">MedSAM</span><span class="tag">semi-supervised</span><span class="tag">OCT</span></div>
+          <div class="tags"><span class="tag">PyTorch</span><span class="tag">MedSAM</span><span class="tag">Semi-Supervised</span><span class="tag">OCT</span></div>
           <div class="actions-row"><a class="more" target="_blank" rel="noopener" href="https://github.com/Hayyan-Arshad/Semi-Supervised_Intraretinal_Cyst_Segmentation_via_Mutual_Learning">code ↗</a></div>
         </div>
       </article>
@@ -236,7 +236,7 @@
           <div class="meta">Appasamy Associates · 2024</div>
           <h3>Retinal-layer segmentation from imperfect labels</h3>
           <p>Trained only on the company's graph-cut segmentations, the network reached <b>Dice above 0.90 for every layer</b> and outperformed the algorithm it learned from. It was later integrated into Appasamy's clinical OCT equipment.</p>
-          <div class="tags"><span class="tag">weak supervision</span><span class="tag">OCT</span></div>
+          <div class="tags"><span class="tag">Weak Supervision</span><span class="tag">OCT</span></div>
         </div>
       </article>
 
@@ -250,7 +250,7 @@
           </svg>
         </div>
         <div class="body">
-          <div class="meta">research internship · 2024–25</div>
+          <div class="meta">Research Internship · 2024–25</div>
           <h3>Semi-supervised intracranial hemorrhage segmentation</h3>
           <p>I combined Mean Teacher, TinySAM and distillation from a MedSAM-based model on labeled and unlabeled CT scans. <b>Mean Teacher reached 0.731 Dice</b>, barely above a supervised U-Net at 0.729. That result shaped how I approached my thesis.</p>
           <div class="tags"><span class="tag">Mean Teacher</span><span class="tag">TinySAM</span><span class="tag">CT</span></div>
@@ -273,7 +273,7 @@
           <div class="meta">Fujifilm · 2023–24</div>
           <h3>Parameter-efficient mammogram classification</h3>
           <p>With about 200 cases and only 61 abnormal training images, full fine-tuning overfit. Freezing the backbone and training small adapters reached <b>83% accuracy on MLO views</b> for BI-RADS 1 vs. 2.</p>
-          <div class="tags"><span class="tag">adapters</span><span class="tag">small data</span></div>
+          <div class="tags"><span class="tag">Adapters</span><span class="tag">Small Data</span></div>
         </div>
       </article>
 
@@ -288,10 +288,10 @@
           </svg>
         </div>
         <div class="body">
-          <div class="meta">IETF NETCONF WG · 2024–now</div>
+          <div class="meta">IETF NETCONF WG · 2024–Now</div>
           <h3>CBOR encoding for HTTPS-based YANG notifications</h3>
           <p>Load tests showed higher throughput for CBOR than JSON and XML at low bandwidth. I co-authored the Internet-Draft, <b>now a NETCONF working group document</b>, and implemented CBOR decoding in libyang.</p>
-          <div class="tags"><span class="tag">libyang</span><span class="tag">RFC 9254</span><span class="tag">networking</span></div>
+          <div class="tags"><span class="tag">libyang</span><span class="tag">RFC 9254</span><span class="tag">Networking</span></div>
           <a class="more" target="_blank" rel="noopener" href="https://datatracker.ietf.org/doc/draft-ietf-netconf-https-notif-cbor/">draft ↗</a>
         </div>
       </article>
@@ -304,7 +304,7 @@
           </svg>
         </div>
         <div class="body">
-          <div class="meta">IEEE year-long project · 2022–23</div>
+          <div class="meta">IEEE Year-Long Project · 2022–23</div>
           <h3>Andromeda: a web search engine</h3>
           <p>I built a crawler, an inverted index and BM25 ranking, served through a Flask API and a Next.js frontend. The system scaled to <b>more than 2.5 million web pages</b>.</p>
           <div class="tags"><span class="tag">BM25</span><span class="tag">MongoDB</span><span class="tag">Flask</span></div>
@@ -316,7 +316,7 @@
   </section>
 
   <section id="publications">
-    <h2 class="sec-title"><span>~/</span>publications</h2>
+    <h2 class="sec-title"><span>~/</span>Publications</h2>
     <p class="sec-sub">Papers and standards contributions.</p>
     <div class="pub">
       <div class="t"><a href="https://datatracker.ietf.org/doc/draft-ietf-netconf-https-notif-cbor/">CBOR Encoding for HTTPS-based YANG Notifications Transport</a></div>
@@ -326,20 +326,20 @@
   </section>
 
   <section id="journey">
-    <h2 class="sec-title"><span>~/</span>journey</h2>
+    <h2 class="sec-title"><span>~/</span>Journey</h2>
     <p class="sec-sub">Where I have been.</p>
     <div class="timeline">
-      <div class="step"><div class="when">oct 2026 – now</div><div class="what">Platform Software Engineer 2, Oracle</div><div class="where">Business Objects Spectra Service Team</div></div>
-      <div class="step"><div class="when">jun 2025 – sep 2026</div><div class="what">Platform Software Engineer 1, Oracle</div><div class="where">Data extraction, deployment and failure diagnosis for Oracle Fusion Cloud</div></div>
-      <div class="step"><div class="when">mar 2025</div><div class="what">IETF 122 Hackathon</div><div class="where">Demonstrated CBOR-encoded YANG notifications and gave an invited talk at IIESoc India</div></div>
-      <div class="step"><div class="when">may – jul 2024</div><div class="what">Software Engineering Intern, Oracle</div><div class="where">Spectra Data Team</div></div>
-      <div class="step"><div class="when">jun 2023 – may 2025</div><div class="what">Research intern, Vision and Image Processing Lab</div><div class="where">With Prof. Jeny Rajan, NITK Surathkal</div></div>
-      <div class="step"><div class="when">dec 2021 – may 2025</div><div class="what">B.Tech. in Computer Science and Engineering, NITK Surathkal</div><div class="where">AI and ML focus · CGPA 9.37/10 · branch rank 7 of 122</div></div>
+      <div class="step"><div class="when">Oct 2026 – Now</div><div class="what">Platform Software Engineer 2, Oracle</div><div class="where">Business Objects Spectra Service Team</div></div>
+      <div class="step"><div class="when">Jun 2025 – Sep 2026</div><div class="what">Platform Software Engineer 1, Oracle</div><div class="where">Data extraction, deployment and failure diagnosis for Oracle Fusion Cloud</div></div>
+      <div class="step"><div class="when">Mar 2025</div><div class="what">IETF 122 Hackathon</div><div class="where">Demonstrated CBOR-encoded YANG notifications and gave an invited talk at IIESoc India</div></div>
+      <div class="step"><div class="when">May – Jul 2024</div><div class="what">Software Engineering Intern, Oracle</div><div class="where">Spectra Data Team</div></div>
+      <div class="step"><div class="when">Jun 2023 – May 2025</div><div class="what">Research Intern, Vision and Image Processing Lab</div><div class="where">With Prof. Jeny Rajan, NITK Surathkal</div></div>
+      <div class="step"><div class="when">Dec 2021 – May 2025</div><div class="what">B.Tech. in Computer Science and Engineering, NITK Surathkal</div><div class="where">AI and ML focus · CGPA 9.37/10 · Branch Rank 7 of 122</div></div>
     </div>
   </section>
 
   <section id="honors">
-    <h2 class="sec-title"><span>~/</span>honors</h2>
+    <h2 class="sec-title"><span>~/</span>Honors</h2>
     <p class="sec-sub">&nbsp;</p>
     <ul class="honors">
       <li><b>KVPY Fellowship</b>IISc Bangalore · AIR 303 (SA, 2020) and 730 (SX, 2021)</li>
@@ -350,7 +350,7 @@
   </section>
 
   <div class="contact">
-    <h2>say hello<span class="cursor" aria-hidden="true" style="margin-left:6px"></span></h2>
+    <h2>Say Hello<span class="cursor" aria-hidden="true" style="margin-left:6px"></span></h2>
     <p>Happy to talk about semi-supervised learning, distillation or medical imaging.</p>
     <div class="social">
       <a href="mailto:hayyanhamnah@gmail.com">hayyanhamnah@gmail.com</a>
